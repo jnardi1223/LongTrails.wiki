@@ -1,1 +1,0 @@
-Where database schema will go. 
