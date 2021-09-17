@@ -13,7 +13,7 @@
 | `updated_at`      | datetime      | not false                   |
 
 
-#Trails
+# Trails
 
 | **Column Name**  | **data type** | **details**                 |
 |------------------|---------------|-----------------------------|
@@ -28,7 +28,7 @@
 | `created_at`     | datetime      | not false                   |
 | `updated_at`     | datetime      | not false                   |
 
-#Parks
+# Parks
 
 | **Column Name**     | **data type** | **details**                 |
 |---------------------|---------------|-----------------------------|
@@ -43,7 +43,7 @@
 | `created_at`        | datetime      | not false                   |
 | `updated_at`        | datetime      | not false                   |
 
-#Reviews
+# Reviews
 
 | **Column Name** | **data type** | **details**             |
 |-----------------|---------------|-------------------------|
@@ -57,7 +57,7 @@
 | `created_at`    | datetime      | not false               |
 | `updated_at`    | datetime      | not false               |
 
-#Photos
+# Photos
 
 | **Column Name** | **data type** | **details**             |
 |-----------------|---------------|-------------------------|
