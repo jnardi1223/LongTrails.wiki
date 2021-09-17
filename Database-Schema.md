@@ -1,6 +1,6 @@
 Database Schema
 
-***users***
+users
 | **Column Name**   | **data type** | **details**                 |
 |-------------------|---------------|-----------------------------|
 | `id`              | integer       | null false, primary key     |
