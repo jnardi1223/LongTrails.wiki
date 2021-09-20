@@ -43,8 +43,7 @@
 | `state`             | string        | not false                   |
 | `town`              | string        | null false                  |
 | `description`       | integer       | null false                  |
-| `acreage`           | integer       | null false                  |
-| `contact`           | integer       | null false                  |
+| `parkType           | string        | null false                  |
 | `highest_elevation` | integer       | null false                  |
 | `created_at`        | datetime      | not false                   |
 | `updated_at`        | datetime      | not false                   |
