@@ -5,7 +5,6 @@
 |-------------------|---------------|-----------------------------|
 | `id`              | integer       | null false, primary key     |
 | `username`        | string        | null false, indexed, unique |
-| `trailname`       | string        |                             |
 | `email`           | string        | null false, indexed, unique |
 | `password_digest` | string        | null false                  |
 | `session_token`   | string        | not false, indexed, unique  |
