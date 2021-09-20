@@ -1,14 +1,14 @@
 Sample State 
 {
-    entities: {
-        users: {
-            23: {
+    entities: {...
+        users: {...
+            23: {...
               	   id: 23,
                    firstname: “Jim“,
                    lastname: “Nardi“,
                    email: “jnardi1223@gmail.com",
             },
-            18: {
+            18: {...
                     id: 18,
                     firstname: “Justin“,
                     lastname: “Gray”,
