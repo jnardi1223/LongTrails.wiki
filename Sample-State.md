@@ -1,17 +1,18 @@
 Sample State 
 {
-    entities: {...
-        users: {...
-            23: {...
+{ entities: {...}, session: {...}, ...etc}
+    entities: {
+        users: {
+            23: {
               	   id: 23,
                    firstname: “Jim“,
                    lastname: “Nardi“,
                    email: “jnardi1223@gmail.com",
             },
-            18: {...
-                    id: 18,
-                    firstname: “Justin“,
-                    lastname: “Gray”,
+            18: {
+                   id: 18,
+                   firstname: “Justin“,
+                   lastname: “Gray”,
                    email: “Justin@hiker.com"
             }, 
             27: {
