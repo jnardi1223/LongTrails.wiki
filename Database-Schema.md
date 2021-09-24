@@ -1,6 +1,6 @@
 # Database Schema
 
-# Users
+# users
 | **Column Name**   | **data type** | **details**                 |
 |-------------------|---------------|-----------------------------|
 | `id`              | integer       | null false, primary key     |
@@ -15,7 +15,7 @@
 * index on session_token, unique: true
 
 
-# Trails
+# trails
 
 | **Column Name**  | **data type** | **details**                 |
 |------------------|---------------|-----------------------------|
@@ -34,7 +34,7 @@
 * park_id references the parks table
 * index on name, unique: true 
 
-# Parks
+# parks
 
 | **Column Name**     | **data type** | **details**                 |
 |---------------------|---------------|-----------------------------|
@@ -50,7 +50,7 @@
 
 * index on park_name 
 
-# Reviews
+# reviews
 
 | **Column Name** | **data type** | **details**             |
 |-----------------|---------------|-------------------------|
@@ -67,7 +67,7 @@
 * user_id references users table 
 * park_id references parks table 
 
-# Photos
+# photos
 
 | **Column Name** | **data type** | **details**             |
 |-----------------|---------------|-------------------------|
