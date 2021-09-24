@@ -1,4 +1,5 @@
 Welcome to the LongTrails wiki!
+[LongTrails Live Site](https://github.com/jnardi1223)
 
 - [MVP List](https://github.com/jnardi1223/LongTrails/wiki/MVP-List)
 - [Database Schema](https://github.com/jnardi1223/LongTrails/wiki/Database-Schema)
