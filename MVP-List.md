@@ -1,5 +1,5 @@
 # MVP List
-Long Trails is a site build for hikers to search, rate and review hikes
+LongTrails is a site build for hikers to search, rate and review hikes
 ### 1. Hosting on Heroku (09/19/2021) 
 
 ### 2. User Auth (09/21/2021), 2 days)
