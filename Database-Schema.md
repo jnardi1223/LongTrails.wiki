@@ -22,7 +22,7 @@
 | `id`             | integer       | null false, primary key     |
 | `trail_name`     | string        | null false, indexed, unique |
 | `summary`        | text          | not false                   |
-| `length`         | text          | null false                  |
+| `length`         | string        | null false                  |
 | `elevation_gain` | integer       | null false                  |
 | `difficulty`     | string        | null false                  |
 | `route_type`     | string        | null false                  |
