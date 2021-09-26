@@ -11,7 +11,7 @@
 | `created_at`      | datetime      | not false                   |
 | `updated_at`      | datetime      | not false                   |
 
-* index on email, unique: true
+* index on username, unique: true
 * index on session_token, unique: true
 
 
