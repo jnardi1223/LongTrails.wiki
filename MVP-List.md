@@ -17,7 +17,7 @@ LongTrails is a site build for hikers to search, rate and review hikes
 - Users can see which trails are available and how popular they are 
 - Provide users with map of the park 
 
-### 5. Reviews/Ratings/Photos (10/5/2021 2 Days) 
+### 5. Reviews/Ratings (10/5/2021 2 Days) 
 - Users can submit reviews and a rating 
 - Users can remove reviews they've posted 
 - Users can rate the trail
